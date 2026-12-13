@@ -1,0 +1,73 @@
+
+> yuerta-pharos-preflight-guard@1.0.0 demo
+> node preflight.mjs demo
+
+{
+  "slot": "B",
+  "label": "run(1) clean control",
+  "approved": true,
+  "reason": "OK_TO_BROADCAST",
+  "evidence": {
+    "block": 34554766,
+    "from": "0xdbc781e11747e6350eb5c71C6F0F9a997C46EE4d",
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "selector": "0xa444f5e9",
+    "remainingPros": "0.00946523",
+    "reservationPros": "0.00053477",
+    "sponsorPoolPros": "409.99345734",
+    "maxFeePerGasGwei": "10.0"
+  }
+}
+{
+  "slot": "C",
+  "label": "run(1) zero-quota wallet",
+  "approved": false,
+  "reason": "RESERVATION_EXCEEDS_REMAINING_QUOTA",
+  "reservationPros": "0.00053477",
+  "remainingPros": "0.0",
+  "note": "Broadcasting anyway = declined sponsorship, tx included 0x0, sender pays gas.",
+  "evidence": {
+    "block": 34554769,
+    "from": "0xd6F81B72BB6E8B5AD8741c46983e7147Cb6344e6",
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "selector": "0xa444f5e9",
+    "remainingPros": "0.0",
+    "reservationPros": "0.00053477",
+    "sponsorPoolPros": "409.99345734",
+    "maxFeePerGasGwei": "10.0"
+  }
+}
+{
+  "slot": "A",
+  "label": "run(0) reverting call",
+  "approved": false,
+  "reason": "TARGET_WOULD_REVERT_QUOTA_SAVED",
+  "savedReservationPros": "0.0015",
+  "detail": "execution reverted (unknown custom error)",
+  "evidence": {
+    "block": 34554771,
+    "from": "0xdd4897Ef8b613e56903FD74b9c8bfca91735a8f0",
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "selector": "0xa444f5e9",
+    "remainingPros": "0.0185",
+    "reservationPros": "0.0015",
+    "sponsorPoolPros": "409.99345734",
+    "maxFeePerGasGwei": "10.0"
+  }
+}
+{
+  "slot": "A",
+  "label": "run(1) over-padded gasLimit",
+  "approved": true,
+  "reason": "OK_TO_BROADCAST",
+  "evidence": {
+    "block": 34554774,
+    "from": "0xdd4897Ef8b613e56903FD74b9c8bfca91735a8f0",
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "selector": "0xa444f5e9",
+    "remainingPros": "0.0185",
+    "reservationPros": "0.003",
+    "sponsorPoolPros": "409.99345734",
+    "maxFeePerGasGwei": "10.0"
+  }
+}
